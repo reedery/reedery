@@ -1,6 +1,6 @@
 # Hello!
 
-I'm Ryan, a creative tools developer interested by new paradigms. Experienced in graphics (web, VR + mobile), creative tools, spatial computing and interactive EdTech experiences. Currently applying video language models to video editing workflows.
+I'm Ryan, a creative tools deisgner/developer most interested in graphics, robotics and physics related domains.
 
 ## 💡 Previously
 
