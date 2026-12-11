@@ -1,15 +1,24 @@
-# Hello!
+```console
+$ whoami
+ryan. i build tools, mostly :D
 
-I'm Ryan, a creative tools deisgner/developer most interested in graphics, robotics and physics related domains.
+$ cat tool.def
+tool := means → ends
 
-## 💡 Previously
+  where means ∈ { powerful ∩ intuitive }
+        ends  ∈ { novel ∩ joyful }
 
-- Technical co-founder, VC-backed, built AI/3D Animation [storytelling software](https://www.youtube.com/@MovieBotTV) that reached 2M young creators.
-- Built interactive 3D science discovery [technology](https://viewer.10k.science) for high school students.
-- Worked on [OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD) infrastructure at DreamWorks Animation.
+$ tree ./experience
+./experience
+├── moviebot ('19-'23)   # technical co-founder, vc-backed. ai/3d storytelling app, 2M+ gen-z creators
+├── 10k.science ('24)    # interactive 3d science discovery for high schoolers (VR + web)
+└── dreamworks ('18-'19) # openusd infra for 
 
+$ tree ./exploring
+./exploring
+├── robotics      # reward design (RL), motion matching, expressiveness, mujoco/isaacsim
+├── gsplats       # capturing, training, 4d representations
 
-## 🌐 Online
-
-- Portfolio: [reedery.github.io](https://reedery.github.io/)
-- Reach out to me via [email](mailto:reede.ryan@gmail.com)
+$ echo $HOME $SITE
+nyc  reedery.github.io
+```
