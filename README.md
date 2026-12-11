@@ -17,7 +17,15 @@ $ tree ./experience
 $ tree ./exploring
 ./exploring
 ├── robotics      # reward design (RL), motion matching, expressiveness, mujoco/isaacsim
-├── gsplats       # capturing, training, 4d representations
+└── gsplats       # capturing, training, 4d representations
+
+$ tree ./inspo
+./inspo
+├── seymour-papert    # mindstorms (1980)
+├── marvin-minsky     # the society of mind (1986)
+├── brenda-laurel     # computers as theatre (1991)
+├── alan-kay          # the early history of smalltalk (1993)
+└── bret-victor       # media for thinking the unthinkable (2013)
 
 $ echo $HOME $SITE
 nyc  reedery.github.io
