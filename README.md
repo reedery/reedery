@@ -12,7 +12,7 @@ $ tree ./experience
 ./experience
 ├── moviebot ('19-'23)   # technical co-founder, vc-backed. ai/3d storytelling app, 2M+ gen-z creators
 ├── 10k.science ('24)    # interactive 3d science discovery for high schoolers (VR + web)
-└── dreamworks ('18-'19) # openusd infra for 
+└── dreamworks ('18-'19) # openusd infra for asset pipelines in modeling, rigging and animation
 
 $ tree ./exploring
 ./exploring
